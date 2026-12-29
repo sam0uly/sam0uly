@@ -26,6 +26,7 @@ Discord bots in Go and JavaScript? Been there. On pause for now. :)
 - **[Spin](https://github.com/sam0uly/spin)** — a universal project scaffolder, template registry, and template engine.
 - **[Bub](https://github.com/sam0uly/bubbleMonitor)** — a glamorous TUI system monitor.
 - **[Mditor](https://github.com/sam0uly/mditor)** — a terminal Markdown editor with Obsidian compatibility.
+- **[Crayon](https://github.com/sam0uly/crayon)** — a zero-dependency, line-incremental syntax highlighter in pure Go.
 - **[Sitch](https://github.com/sam0uly/sitch)** — a grid-based, blazingly fast system information CLI.
 - **Mural** *(coming soon)* — a wallpaper daemon and a TUI manager/viewer. Because even your desktop deserves a good interface.
 
